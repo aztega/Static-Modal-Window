@@ -1,7 +1,9 @@
 # Static Modal Window
 
-## Task with Habsida
+A Habsida task practicing CSS positioning and z-index with a static modal window.
 
-### css position and z-index practice
+**Live site:** https://aztega.github.io/Static-Modal-Window/
 
-https://aztega.github.io/Static-Modal-Window/
+## Built with
+- HTML
+- CSS
